@@ -1,0 +1,32 @@
+[project]
+name = "hello-ai-agent"
+version = "0.1.0"
+description = "To learn how to use langgraph to develop ai agent"
+authors = [
+    {name = "fridenzhang",email = "fridenzhang@gmail.com"}
+]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = "3.13.*"
+dependencies = [
+    "langgraph (>=1.0.2,<2.0.0)",
+    "python-dotenv (>=1.2.1,<2.0.0)",
+    "loguru (>=0.7.3,<0.8.0)",
+    "langchain (>=1.0.3,<2.0.0)",
+    "langchain-openai (>=1.0.2,<2.0.0)"
+]
+
+[dependency-groups]
+dev = [
+    "langgraph (>=1.0.2,<2.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+name = "hello-ai-agent"
+version = "0.1.0"
+package-mode = false
